@@ -1,2 +1,1 @@
 <b>Welcome to the KillStats wiki!</b>
-<button>swd</button>
